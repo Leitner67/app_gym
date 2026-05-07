@@ -1,0 +1,10 @@
+- hacer el codigo para movil y para pc
+- hacer que el codigo comparta un menu principal y/o que tenga un apartado de ejercicios en casa y ejercicios de gym, como un botoncito con una animacion que lleve a uno u a otro de estos apartados
+- cambiarle los colores por colores mas azules, blancos, claros
+- cambiar todo lo de los ejercicios, que sea capaz de ser una app de planificacion, que sea capaz de servir como plantilla y un generador de ejercicios
+- que instruya acerca de ejercicios y algunas que otras cosas (como dietas y eso)
+- cambiar todo lo de la quema de grasa, añadir apartados de pasos diarios
+- tener un apartado de medidas antropometricas (opcional, porcentaje de grasa) imc, registro de peso diario, cuantas calorias debe consumir dependiendo al peso, altura, movimiento semanal, etc
+- que use sqlite3 para guardar datos
+- obviamente debe usar flet
+- que vaya separado por carpetas
